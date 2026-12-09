@@ -194,6 +194,8 @@ Lead with the result, then the detail:
 ## Where the tests are
 ```
 
+If the user has not asked for a specific output, also save this report as a Markdown file in the project root, named `module-breaker-report-<YYYY-MM-DD>.md`: the confirmed defects the breakers found, each with its reproduce command and a suggested fix (what to change and where), and tell the user where the file is.
+
 The tests stay in `<tests dir>/breakers/<module>/` as regression tests. Failing tests for confirmed defects will keep failing until the code is fixed, so tell the user that plainly and offer to fix the defects or to mark those tests as expected failures. Delete test files you classified as test defects.
 
 ## Guardrails

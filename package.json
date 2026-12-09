@@ -1,6 +1,6 @@
 {
   "name": "@intalix/intalix-skills",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Intalix agent skills for Claude Code, Codex, OpenCode, Antigravity and other SKILL.md harnesses, installed with one npx command.",
   "bin": {
     "intalix-skills": "dist/cli.js"
